@@ -1,10 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 244" width="386" height="244" fill="none">
-  <rect x="1" y="1" width="384" height="242" rx="20" fill="#071122" stroke="#22d3ee" stroke-opacity="0.52" stroke-width="1.5"/>
-  <rect x="24" y="0" width="96" height="3.5" rx="1.5" fill="#22d3ee"/>
-  <text x="26" y="40" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">NODE 01 • MULTI-AGENT AI</text>
-  <text x="26" y="75" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="24" font-weight="900">ResearchAI Platform</text>
-  <text x="26" y="106" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="13">7 autonomous agents • &lt;45s synthesis</text>
-  <text x="26" y="128" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="13">Truth Graph • 6-Format Export • AES-256</text>
-  <rect x="26" y="158" width="95" height="28" rx="14" fill="#0c2036" stroke="#22d3ee" stroke-opacity="0.45"/><text x="74" y="176" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">Gemini 2.5</text><rect x="129" y="158" width="88" height="28" rx="14" fill="#171636" stroke="#818cf8" stroke-opacity="0.45"/><text x="173" y="176" text-anchor="middle" fill="#818cf8" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">LLaMA 3.3</text><rect x="225" y="158" width="88" height="28" rx="14" fill="#0c2036" stroke="#38bdf8" stroke-opacity="0.45"/><text x="269" y="176" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700">Streamlit</text>
-  <text x="26" y="217" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="800">↗ Open Live Demo</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 286" width="360" height="286" fill="none">
+  <defs>
+    <radialGradient id="ph_rai" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ps_rai" cx="33%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#f8fafc" stop-opacity="0.9"/>
+      <stop offset="30%" stop-color="#22d3ee"/>
+      <stop offset="74%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#062134"/>
+    </radialGradient>
+    <filter id="pf_rai" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Ambient floating aura (zero solid black box!) -->
+  <ellipse cx="180" cy="88" rx="135" ry="74" fill="url(#ph_rai)"/>
+  <ellipse cx="180" cy="148" rx="76" ry="12" fill="#22d3ee" fill-opacity="0.18"/>
+
+  <!-- Floating 3D Ringed Core Sculpture -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4;0,4;0,-4" dur="5.2s" repeatCount="indefinite"/>
+    <ellipse cx="180" cy="82" rx="92" ry="25" transform="rotate(-14 180 82)" stroke="#22d3ee" stroke-opacity="0.52" stroke-width="2" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="48" to="0" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+    <polygon points="226.8,55.0 226.8,109.0 180.0,136.0 133.2,109.0 133.2,55.0 180.0,28.0" fill="#062134" fill-opacity="0.65" stroke="#22d3ee" stroke-opacity="0.72" stroke-width="1.6" filter="url(#pf_rai)"/>
+    <circle cx="180" cy="82" r="24" fill="url(#ps_rai)"/><text x="180" y="88" text-anchor="middle" fill="#fff" font-family="Segoe UI, sans-serif" font-size="19" font-weight="900">7</text><circle cx="146" cy="64" r="5" fill="#22d3ee"/><circle cx="214" cy="64" r="5" fill="#818cf8"/><circle cx="146" cy="100" r="5" fill="#38bdf8"/><circle cx="214" cy="100" r="5" fill="#22d3ee"/>
+    <path d="M 90 105 A 92 25 -14 0 0 270 59" stroke="#22d3ee" stroke-opacity="0.92" stroke-width="2.2" fill="none"/>
+  </g>
+
+  <!-- Crisp Glass Caption Plate Below Floating 3D Core -->
+  <rect x="14" y="160" width="332" height="114" rx="22" fill="#061124" fill-opacity="0.9" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1.4"/>
+  <text x="180" y="180" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.2">MULTI-AGENT SWARM</text>
+  <text x="180" y="201" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="18.5" font-weight="900">ResearchAI Platform</text>
+  <text x="180" y="214" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10.2" font-weight="600">7 Agents • &lt;45s Synthesis • 98% Accuracy</text>
+  <rect x="48" y="220" width="92" height="24" rx="12" fill="#062134" stroke="#22d3ee" stroke-opacity="0.55"/><text x="94" y="236" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="10.2" font-weight="800">Gemini 2.5</text><rect x="148" y="220" width="85" height="24" rx="12" fill="#062134" stroke="#22d3ee" stroke-opacity="0.55"/><text x="190" y="236" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="10.2" font-weight="800">LLaMA 3.3</text><rect x="241" y="220" width="72" height="24" rx="12" fill="#062134" stroke="#22d3ee" stroke-opacity="0.55"/><text x="277" y="236" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="10.2" font-weight="800">AES-256</text>
+  <text x="180" y="264" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="11" font-weight="800">↗ OPEN LIVE DEMO</text>
 </svg>
