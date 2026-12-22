@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="1200" height="225" fill="none">
+  <g transform="translate(0,0)">
+    <rect width="286" height="225" rx="18" fill="#071122" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.2">⬡ LANGUAGES</text>
+    <line x1="22" y1="48" x2="264" y2="48" stroke="#1e293b"/>
+    <rect x="22" y="68" width="71" height="27" rx="13.5" fill="#0a162b" stroke="#22d3ee" stroke-opacity="0.42"/><circle cx="34" cy="82" r="3" fill="#22d3ee"/><text x="43" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Python</text>
+<rect x="101" y="68" width="54" height="27" rx="13.5" fill="#0a162b" stroke="#38bdf8" stroke-opacity="0.42"/><circle cx="113" cy="82" r="3" fill="#38bdf8"/><text x="122" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">C</text>
+<rect x="163" y="68" width="54" height="27" rx="13.5" fill="#0a162b" stroke="#818cf8" stroke-opacity="0.42"/><circle cx="175" cy="82" r="3" fill="#818cf8"/><text x="184" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">C++</text>
+<rect x="22" y="103" width="99" height="27" rx="13.5" fill="#0a162b" stroke="#22d3ee" stroke-opacity="0.42"/><circle cx="34" cy="116" r="3" fill="#22d3ee"/><text x="43" y="120" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">TypeScript</text>
+<rect x="129" y="103" width="99" height="27" rx="13.5" fill="#0a162b" stroke="#38bdf8" stroke-opacity="0.42"/><circle cx="141" cy="116" r="3" fill="#38bdf8"/><text x="150" y="120" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">JavaScript</text>
+<rect x="22" y="138" width="54" height="27" rx="13.5" fill="#0a162b" stroke="#818cf8" stroke-opacity="0.42"/><circle cx="34" cy="152" r="3" fill="#818cf8"/><text x="43" y="156" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">SQL</text>
+  </g>
+  <g transform="translate(304,0)">
+    <rect width="286" height="225" rx="18" fill="#071122" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#818cf8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.2">⬡ AI &amp; MULTI-AGENT</text>
+    <line x1="22" y1="48" x2="264" y2="48" stroke="#1e293b"/>
+    <rect x="22" y="68" width="78" height="27" rx="13.5" fill="#0a162b" stroke="#818cf8" stroke-opacity="0.42"/><circle cx="34" cy="82" r="3" fill="#818cf8"/><text x="43" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">PyTorch</text>
+<rect x="108" y="68" width="99" height="27" rx="13.5" fill="#0a162b" stroke="#22d3ee" stroke-opacity="0.42"/><circle cx="120" cy="82" r="3" fill="#22d3ee"/><text x="129" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">TensorFlow</text>
+<rect x="22" y="103" width="64" height="27" rx="13.5" fill="#0a162b" stroke="#38bdf8" stroke-opacity="0.42"/><circle cx="34" cy="116" r="3" fill="#38bdf8"/><text x="43" y="120" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Keras</text>
+<rect x="94" y="103" width="113" height="27" rx="13.5" fill="#0a162b" stroke="#818cf8" stroke-opacity="0.42"/><circle cx="106" cy="116" r="3" fill="#818cf8"/><text x="116" y="120" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Scikit-learn</text>
+<rect x="22" y="138" width="71" height="27" rx="13.5" fill="#0a162b" stroke="#22d3ee" stroke-opacity="0.42"/><circle cx="34" cy="152" r="3" fill="#22d3ee"/><text x="43" y="156" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">OpenCV</text>
+<rect x="101" y="138" width="58" height="27" rx="13.5" fill="#0a162b" stroke="#38bdf8" stroke-opacity="0.42"/><circle cx="113" cy="152" r="3" fill="#38bdf8"/><text x="122" y="156" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">LLMs</text>
+<rect x="22" y="173" width="106" height="27" rx="13.5" fill="#0a162b" stroke="#818cf8" stroke-opacity="0.42"/><circle cx="34" cy="186" r="3" fill="#818cf8"/><text x="43" y="190" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Multi-Agent</text>
+  </g>
+  <g transform="translate(608,0)">
+    <rect width="286" height="225" rx="18" fill="#071122" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#38bdf8" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.2">⬡ WEB &amp; UI</text>
+    <line x1="22" y1="48" x2="264" y2="48" stroke="#1e293b"/>
+    <rect x="22" y="68" width="99" height="27" rx="13.5" fill="#0a162b" stroke="#f8fafc" stroke-opacity="0.42"/><circle cx="34" cy="82" r="3" fill="#f8fafc"/><text x="43" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Next.js 16</text>
+<rect x="129" y="68" width="85" height="27" rx="13.5" fill="#0a162b" stroke="#22d3ee" stroke-opacity="0.42"/><circle cx="141" cy="82" r="3" fill="#22d3ee"/><text x="150" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">React 19</text>
+<rect x="22" y="103" width="106" height="27" rx="13.5" fill="#0a162b" stroke="#38bdf8" stroke-opacity="0.42"/><circle cx="34" cy="116" r="3" fill="#38bdf8"/><text x="43" y="120" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Tailwind v4</text>
+<rect x="136" y="103" width="120" height="27" rx="13.5" fill="#0a162b" stroke="#818cf8" stroke-opacity="0.42"/><circle cx="148" cy="116" r="3" fill="#818cf8"/><text x="157" y="120" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Framer Motion</text>
+<rect x="22" y="138" width="92" height="27" rx="13.5" fill="#0a162b" stroke="#22d3ee" stroke-opacity="0.42"/><circle cx="34" cy="152" r="3" fill="#22d3ee"/><text x="43" y="156" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Streamlit</text>
+<rect x="122" y="138" width="92" height="27" rx="13.5" fill="#0a162b" stroke="#38bdf8" stroke-opacity="0.42"/><circle cx="134" cy="152" r="3" fill="#38bdf8"/><text x="143" y="156" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Bootstrap</text>
+  </g>
+  <g transform="translate(912,0)">
+    <rect width="288" height="225" rx="18" fill="#071122" stroke="#1e293b" stroke-width="1.4"/>
+    <text x="22" y="34" fill="#22d3ee" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.2">⬡ DATA &amp; CLOUD</text>
+    <line x1="22" y1="48" x2="266" y2="48" stroke="#1e293b"/>
+    <rect x="22" y="68" width="64" height="27" rx="13.5" fill="#0a162b" stroke="#22d3ee" stroke-opacity="0.42"/><circle cx="34" cy="82" r="3" fill="#22d3ee"/><text x="43" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">NumPy</text>
+<rect x="94" y="68" width="71" height="27" rx="13.5" fill="#0a162b" stroke="#818cf8" stroke-opacity="0.42"/><circle cx="106" cy="82" r="3" fill="#818cf8"/><text x="116" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Pandas</text>
+<rect x="174" y="68" width="71" height="27" rx="13.5" fill="#0a162b" stroke="#38bdf8" stroke-opacity="0.42"/><circle cx="186" cy="82" r="3" fill="#38bdf8"/><text x="195" y="86" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Plotly</text>
+<rect x="22" y="103" width="85" height="27" rx="13.5" fill="#0a162b" stroke="#22d3ee" stroke-opacity="0.42"/><circle cx="34" cy="116" r="3" fill="#22d3ee"/><text x="43" y="120" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Power BI</text>
+<rect x="115" y="103" width="64" height="27" rx="13.5" fill="#0a162b" stroke="#818cf8" stroke-opacity="0.42"/><circle cx="127" cy="116" r="3" fill="#818cf8"/><text x="136" y="120" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">MySQL</text>
+<rect x="22" y="138" width="113" height="27" rx="13.5" fill="#0a162b" stroke="#f8fafc" stroke-opacity="0.42"/><circle cx="34" cy="152" r="3" fill="#f8fafc"/><text x="43" y="156" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Git &amp; Vercel</text>
+<rect x="143" y="138" width="99" height="27" rx="13.5" fill="#0a162b" stroke="#22d3ee" stroke-opacity="0.42"/><circle cx="155" cy="152" r="3" fill="#22d3ee"/><text x="164" y="156" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700">Gemini API</text>
+  </g>
+</svg>

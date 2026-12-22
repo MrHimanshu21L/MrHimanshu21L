@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 322" width="1200" height="322" fill="none">
+  <defs>
+    <radialGradient id="sw_bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0b162c"/><stop offset="58%" stop-color="#050a16"/><stop offset="100%" stop-color="#03060e"/>
+    </radialGradient>
+    <radialGradient id="sw_cyan_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.34"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sw_ind_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.30"/><stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sw_rim" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.52"/><stop offset="50%" stop-color="#1e293b" stop-opacity="0.65"/><stop offset="100%" stop-color="#818cf8" stop-opacity="0.52"/>
+    </linearGradient>
+    <linearGradient id="sw_line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="sw_core" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#ecfeff"/><stop offset="32%" stop-color="#22d3ee"/><stop offset="72%" stop-color="#4338ca"/><stop offset="100%" stop-color="#0f172a"/>
+    </radialGradient>
+    <filter id="sw_glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter></defs>
+  <rect width="1200" height="322" rx="22" fill="url(#sw_bg)" stroke="url(#sw_rim)" stroke-width="1.5"/>
+  <rect x="26" y="18" width="320" height="28" rx="14" fill="#061224" stroke="#22d3ee" stroke-opacity="0.45"/>
+  <text x="186" y="36" text-anchor="middle" fill="#67e8f9" font-family="Segoe UI, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">⬡ VERIFIED INTERNSHIPS &amp; CREDENTIALS</text>
+  <path d="M 138 175 Q 254 115 369 132 T 600 108 T 831 132 T 1062 175" stroke="#1e293b" stroke-width="6" fill="none"/>
+  <path d="M 138 175 Q 254 115 369 132 T 600 108 T 831 132 T 1062 175" stroke="url(#sw_line)" stroke-width="2.4" stroke-dasharray="10 8" fill="none"><animate attributeName="stroke-dashoffset" from="36" to="0" dur="2.6s" repeatCount="indefinite"/></path>
+  <g>
+      <polygon points="164.0,160.0 164.0,190.0 138.0,205.0 112.0,190.0 112.0,160.0 138.0,145.0" fill="#061022" stroke="#22d3ee" stroke-width="2" filter="url(#sw_glow)"/>
+      <text x="138" y="181" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="900">PY</text>
+      <rect x="62" y="213" width="152" height="36" rx="10" fill="#050c19" stroke="#22d3ee" stroke-opacity="0.45"/>
+      <text x="138" y="229" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">Aagaaz Intern</text>
+      <text x="138" y="243" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="600">Python • 85.33%</text>
+    </g><g>
+      <polygon points="395.0,117.0 395.0,147.0 369.0,162.0 343.0,147.0 343.0,117.0 369.0,102.0" fill="#061022" stroke="#38bdf8" stroke-width="2" filter="url(#sw_glow)"/>
+      <text x="369" y="138" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="900">C</text>
+      <rect x="293" y="170" width="152" height="36" rx="10" fill="#050c19" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="369" y="186" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">Edulogy Intern</text>
+      <text x="369" y="200" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="600">Systems • A++</text>
+    </g><g>
+      <polygon points="626.0,93.0 626.0,123.0 600.0,138.0 574.0,123.0 574.0,93.0 600.0,78.0" fill="#061022" stroke="#fbbf24" stroke-width="2" filter="url(#sw_glow)"/>
+      <text x="600" y="114" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="900">★</text>
+      <rect x="524" y="146" width="152" height="36" rx="10" fill="#050c19" stroke="#fbbf24" stroke-opacity="0.45"/>
+      <text x="600" y="162" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">IIT Bombay</text>
+      <text x="600" y="176" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="600">3 Verified Certs</text>
+    </g><g>
+      <polygon points="857.0,117.0 857.0,147.0 831.0,162.0 805.0,147.0 805.0,117.0 831.0,102.0" fill="#061022" stroke="#818cf8" stroke-width="2" filter="url(#sw_glow)"/>
+      <text x="831" y="138" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="900">ML</text>
+      <rect x="755" y="170" width="152" height="36" rx="10" fill="#050c19" stroke="#818cf8" stroke-opacity="0.45"/>
+      <text x="831" y="186" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">EzyIntern ML</text>
+      <text x="831" y="200" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="600">93% • 94% Attend.</text>
+    </g><g>
+      <polygon points="1088.0,160.0 1088.0,190.0 1062.0,205.0 1036.0,190.0 1036.0,160.0 1062.0,145.0" fill="#061022" stroke="#a78bfa" stroke-width="2" filter="url(#sw_glow)"/>
+      <text x="1062" y="181" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="900">6×</text>
+      <rect x="986" y="213" width="152" height="36" rx="10" fill="#050c19" stroke="#a78bfa" stroke-opacity="0.45"/>
+      <text x="1062" y="229" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="800">Cisco Academy</text>
+      <text x="1062" y="243" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="9.5" font-weight="600">Py • JS • Cyber</text>
+    </g>
+  <rect x="64" y="266" width="1072" height="36" rx="18" fill="#071226" stroke="#22d3ee" stroke-opacity="0.4"/>
+  <text x="260" y="289" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Class 10 (BSEB): <tspan fill="#22d3ee" font-weight="800">92% • Rank 1 in School</tspan></text>
+  <line x1="428" y1="274" x2="428" y2="294" stroke="#1e293b"/>
+  <text x="600" y="289" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="12.5" font-weight="800">🎓 B.Tech CSE (AI &amp; ML) • BPMCE • <tspan fill="#38bdf8">8.13 CGPA</tspan></text>
+  <line x1="772" y1="274" x2="772" y2="294" stroke="#1e293b"/>
+  <text x="940" y="289" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">Class 12 (PCM): <tspan fill="#818cf8" font-weight="800">84.6% • BSEB</tspan></text>
+</svg>
