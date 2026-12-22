@@ -2,7 +2,7 @@
 
 <!-- ⬡ Multi-Agent Swarm 3D Hero Banner (Clickable → Portfolio) -->
 <a href="https://github.com/MrHimanshu21L/Mr.Himanshu-portfolio">
-  <img width="100%" src="./assets/hero-swarm.png" alt="Himanshu Kumar Gupta — Multi-Agent Swarm AI & ML Banner" />
+  <img width="100%" src="./assets/hero-swarm.svg" alt="Himanshu Kumar Gupta — Multi-Agent Swarm AI & ML Banner" />
 </a>
 
 <br /><br />
