@@ -44,8 +44,8 @@
 
 <br />
 
-<!-- ⬡ 4-Sector Floating 3D Tech Reactor -->
-<img width="100%" src="./assets/skills-swarm.svg" alt="4-Sector 3D Tech Reactor" />
+<!-- ⬡ 3D Holographic Glass Vault — Animated Tech Stack & Languages -->
+<img width="100%" src="./assets/skills-swarm.svg" alt="3D Holographic Glass Vault — Tech Stack & Languages" />
 
 <br /><br />
 
